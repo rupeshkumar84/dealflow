@@ -1,6 +1,8 @@
 # DealFlow
 **Match businesses by what they need and what they offer.** Built for HackNova 2026.
 
+**Live demo:** https://dealflowr.vercel.app (login: `demo@dealflow.com` / `demo12345`)
+
 ## Screenshots
 | | |
 |---|---|
