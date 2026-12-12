@@ -1,6 +1,14 @@
 # DealFlow
 **Match businesses by what they need and what they offer.** Built for HackNova 2026.
 
+## Screenshots
+| | |
+|---|---|
+| ![Landing page with 3D Need meets Offer scene](docs/screenshots/01-landing.png) **Landing** (Three.js "Need meets Offer") | ![Explainable matches, day theme](docs/screenshots/02-matches-day.png) **Matches** with score and reasons |
+| ![Posting a need by voice](docs/screenshots/03-voice-post.png) **Fill a listing by voice** | ![Meetings and video calls](docs/screenshots/04-meetings.png) **Meetings** and video calls |
+
+![Matches in night theme](docs/screenshots/05-matches-night.png)
+
 ## Problem
 Small businesses (shops, agencies, manufacturers, freelancers) waste time finding the right local partner:
 a cafe needs a delivery partner, an agency needs a developer, a factory needs buyers. Today this happens through
