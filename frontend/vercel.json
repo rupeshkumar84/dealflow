@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://REPLACE-WITH-BACKEND-URL/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://goal-receiving-casual-promises.trycloudflare.com/api/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
